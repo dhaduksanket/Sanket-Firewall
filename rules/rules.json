@@ -17,6 +17,18 @@
             "ports": [443],
             "enabled": true,
             "priority": 100
+        },
+
+        {
+            "id": "RULE-002",
+            "name": "Allow HTTP",
+            "action": "ALLOW",
+            "protocol": "TCP",
+            "source_ip": "ANY",
+            "destination_ip": "ANY",
+            "ports": [80],
+            "enabled": true,
+            "priority": 110
         }
     ]
 }
