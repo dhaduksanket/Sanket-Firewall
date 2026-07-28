@@ -1,20 +1,25 @@
 # Virtual Environments
 venv/
 
-# Python cache files
+# Python Cache
 __pycache__/
-*.pyc
+*.py[cod]
 
 # Environment Files
 .env
+.env.*
 
-# VS Code settings
+# VS Code Settings
 .vscode/
 
-# Log files
+# Log Files
 *.log
 logs/
 
-# OS files
+# OS Files
 Thumbs.db
 .DS_Store
+
+# Temporary Firewall Test Backups
+*_backup*.json
+*_backup*.py
