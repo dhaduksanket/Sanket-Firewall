@@ -1,0 +1,22 @@
+{
+    "firewall": {
+        "name": "Sanket Firewall",
+        "version": "1.0.0",
+        "default_policy": "DENY",
+        "logging": true
+    },
+
+    "rules": [
+        {
+            "id": "RULE-001",
+            "name": "Allow HTTPS",
+            "action": "ALLOW",
+            "protocol": "TCP",
+            "source_ip": "ANY",
+            "destination_ip": "ANY",
+            "ports": [443],
+            "enabled": true,
+            "priority": 100
+        }
+    ]
+}
